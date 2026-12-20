@@ -6,7 +6,7 @@ My Java solutions and complexity notes for Data Structures &amp; Algorithms prob
 This repository contains my solutions and time/space complexity notes for algorithmic problems on **LeetCode** and **Codeforces**, written in **Java**.
 
 ## 📊 CodeForces Stats
-![Codeforces Stats](https://vercel.app)
+[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=redheadphone&theme=github_dark&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/0xmust4fa)
 
 ## 📊 LeetCode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/0xmust4fa?theme=dark&font=Merriweather%20Sans&ext=activity)
