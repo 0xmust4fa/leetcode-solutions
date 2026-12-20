@@ -26,4 +26,13 @@ This repository contains my solutions and time/space complexity notes for algori
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/0xmust4fa/dsa-practice/tree/master/0014-longest-common-prefix) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/0xmust4fa/dsa-practice/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/0xmust4fa/dsa-practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
