@@ -17,6 +17,7 @@ This repository contains my solutions and time/space complexity notes for algori
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/0xmust4fa/dsa-practice/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
 ## Math
 |  |
@@ -31,6 +32,7 @@ This repository contains my solutions and time/space complexity notes for algori
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/0xmust4fa/dsa-practice/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/0xmust4fa/dsa-practice/tree/master/0014-longest-common-prefix) |
 ## Trie
 |  |
