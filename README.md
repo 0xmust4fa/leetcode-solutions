@@ -11,3 +11,19 @@ This repository contains my solutions and time/space complexity notes for algori
 ## 📂 Structure
 - `leetcode/` — Categorized by data structure and algorithm pattern (Arrays, Hashing, Stacks, Strings).
 - `codeforces/` — Competitive programming solutions focused on math, greedy logic, and string manipulation.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
+<!---LeetCode Topics End-->
