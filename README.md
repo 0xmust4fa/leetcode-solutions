@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 16 | 7 |
+| 19 | 7 |
 
 ---
 
@@ -15,10 +15,10 @@
 - [*special](#special) (1)
 - [brute force](#brute-force) (4)
 - [greedy](#greedy) (3)
-- [implementation](#implementation) (11)
+- [implementation](#implementation) (14)
 - [math](#math) (4)
 - [sortings](#sortings) (1)
-- [strings](#strings) (6)
+- [strings](#strings) (7)
 
 ---
 
@@ -49,6 +49,8 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 59A | [Слово](https://codeforces.com/contest/59/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/59/A%20-%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%BE/solution.java) |
+| 110A | [Почти счастливое число](https://codeforces.com/contest/110/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/110/A%20-%20%D0%9F%D0%BE%D1%87%D1%82%D0%B8%20%D1%81%D1%87%D0%B0%D1%81%D1%82%D0%BB%D0%B8%D0%B2%D0%BE%D0%B5%20%D1%87%D0%B8%D1%81%D0%BB%D0%BE/solution.java) |
 | 112A | [Петя и строки](https://codeforces.com/contest/112/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/112/A%20-%20%D0%9F%D0%B5%D1%82%D1%8F%20%D0%B8%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8/solution.java) |
 | 158A | [Следующий раунд](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/158/A%20-%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D1%80%D0%B0%D1%83%D0%BD%D0%B4/solution.java) |
 | 236A | [Девушка или Юноша](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/236/A%20-%20%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%AE%D0%BD%D0%BE%D1%88%D0%B0/solution.java) |
@@ -60,6 +62,7 @@
 | 546A | [Солдат и бананы](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/546/A%20-%20%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82%20%D0%B8%20%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD%D1%8B/solution.java) |
 | 734A | [Антон и Даник](https://codeforces.com/contest/734/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/734/A%20-%20%D0%90%D0%BD%D1%82%D0%BE%D0%BD%20%D0%B8%20%D0%94%D0%B0%D0%BD%D0%B8%D0%BA/solution.java) |
 | 791A | [Мишка и старший брат](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/791/A%20-%20%D0%9C%D0%B8%D1%88%D0%BA%D0%B0%20%D0%B8%20%D1%81%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B9%20%D0%B1%D1%80%D0%B0%D1%82/solution.java) |
+| 977A | [Неправильное вычитание](https://codeforces.com/contest/977/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/977/A%20-%20%D0%9D%D0%B5%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%8B%D1%87%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5/solution.java) |
 
 ### math
 
@@ -80,6 +83,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 59A | [Слово](https://codeforces.com/contest/59/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/59/A%20-%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%BE/solution.java) |
 | 71A | [Слишком длинные слова](https://codeforces.com/contest/71/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/71/A%20-%20%D0%A1%D0%BB%D0%B8%D1%88%D0%BA%D0%BE%D0%BC%20%D0%B4%D0%BB%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0/solution.java) |
 | 112A | [Петя и строки](https://codeforces.com/contest/112/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/112/A%20-%20%D0%9F%D0%B5%D1%82%D1%8F%20%D0%B8%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8/solution.java) |
 | 236A | [Девушка или Юноша](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/dsa-practice/blob/HEAD/236/A%20-%20%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%AE%D0%BD%D0%BE%D1%88%D0%B0/solution.java) |
