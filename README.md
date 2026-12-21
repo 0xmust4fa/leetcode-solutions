@@ -1,12 +1,9 @@
 # dsa-practice
-My Java solutions and complexity notes for Data Structures &amp; Algorithms problems on LeetCode and Codeforces.
+My Java solutions and complexity notes for Data Structures &amp; Algorithms problems on LeetCode.
 
 # Data Structures & Algorithms Practice (Java)
 
-This repository contains my solutions and time/space complexity notes for algorithmic problems on **LeetCode** and **Codeforces**, written in **Java**.
-
-## 📊 CodeForces Stats
-[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=0xmust4fa&theme=github_dark&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/0xmust4fa)
+This repository contains my solutions and time/space complexity notes for algorithmic problems on **LeetCode** written in **Java**.
 
 ## 📊 LeetCode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/0xmust4fa?theme=dark&font=Merriweather%20Sans&ext=activity)
