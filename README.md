@@ -19,6 +19,7 @@ This repository contains my solutions and time/space complexity notes for algori
 | ------- |
 | [0001-two-sum](https://github.com/0xmust4fa/dsa-practice/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -34,6 +35,7 @@ This repository contains my solutions and time/space complexity notes for algori
 | [0058-length-of-last-word](https://github.com/0xmust4fa/dsa-practice/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/0xmust4fa/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
+| [0242-valid-anagram](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Array
 |  |
 | ------- |
@@ -72,4 +74,8 @@ This repository contains my solutions and time/space complexity notes for algori
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/0xmust4fa/dsa-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
