@@ -25,6 +25,7 @@ This repository contains my solutions and time/space complexity notes for algori
 | ------- |
 | [0013-roman-to-integer](https://github.com/0xmust4fa/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0168-excel-sheet-column-title](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 ## String
 |  |
 | ------- |
@@ -35,6 +36,7 @@ This repository contains my solutions and time/space complexity notes for algori
 | [0058-length-of-last-word](https://github.com/0xmust4fa/dsa-practice/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/0xmust4fa/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/0xmust4fa/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Array
 |  |
